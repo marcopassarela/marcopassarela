@@ -222,13 +222,13 @@
     >
       . Commits:
       <tspan class="line">...</tspan>
-      <tspan class="green">1,040</tspan>
+      <tspan class="green">1,067</tspan>
 
       <tspan class="line"> | </tspan>
 
       <tspan class="orange">Followers:</tspan>
       <tspan class="line">.......</tspan>
-      <tspan class="green">16</tspan>
+      <tspan class="green">15</tspan>
     </text>
 
     <text
@@ -237,15 +237,15 @@
       class="orange"
     >
       . Lines of Code:
-      <tspan class="green">117,520</tspan>
+      <tspan class="green">120,571</tspan>
 
       <tspan class="line"> ( </tspan>
 
-      <tspan class="green">150,800++</tspan>
+      <tspan class="green">154,715++</tspan>
 
       <tspan class="line">, </tspan>
 
-      <tspan class="red">33,280--</tspan>
+      <tspan class="red">34,144--</tspan>
 
       <tspan class="line"> )</tspan>
     </text>
