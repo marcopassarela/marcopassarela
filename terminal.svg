@@ -222,7 +222,7 @@
     >
       . Commits:
       <tspan class="line">...</tspan>
-      <tspan class="green">1,110</tspan>
+      <tspan class="green">1,106</tspan>
 
       <tspan class="line"> | </tspan>
 
@@ -237,15 +237,15 @@
       class="orange"
     >
       . Lines of Code:
-      <tspan class="green">125,430</tspan>
+      <tspan class="green">124,978</tspan>
 
       <tspan class="line"> ( </tspan>
 
-      <tspan class="green">160,950++</tspan>
+      <tspan class="green">160,370++</tspan>
 
       <tspan class="line">, </tspan>
 
-      <tspan class="red">35,520--</tspan>
+      <tspan class="red">35,392--</tspan>
 
       <tspan class="line"> )</tspan>
     </text>
